@@ -1,0 +1,10 @@
+# generated data
+data/*.csv
+data/*.html
+local_data/
+
+# node
+node_modules/
+
+# system files
+.DS_Store
